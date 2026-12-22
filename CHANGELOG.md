@@ -1,3 +1,7 @@
+## [0.4.1] - 2026-12-22
+
+- Detections now return a single `resource` column holding the resource name, instead of three columns with that name. (#16)
+
 ## v0.3.0 [2025-03-03]
 
 _Enhancements_
